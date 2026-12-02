@@ -1,5 +1,5 @@
 <template>
-    <div v-for="project in projects" v-bind:key="project.name" class="md:rounded-lg lg:rounded-lg bg-[#D4AF37] lg:text-xl bg-opacity-85 w-full gap-4 p-2 md:w-[400px] md:h-[300px] flex flex-col items-start lg:gap-4 lg:p-4 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-[1.15] hover:bg-opacity-100 duration-300 font-shareTech">
+    <div v-for="project in projects" v-bind:key="project.name" class="md:rounded-lg lg:rounded-lg bg-[#D4AF37] lg:text-xl bg-opacity-75 w-full gap-4 p-2 md:w-[400px] md:h-[300px] flex flex-col items-start lg:gap-4 lg:p-4 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-[1.15] hover:bg-opacity-100 duration-300 font-shareTech">
         <p class="self-center font-bold text-lg lg:text-2xl">{{project.name}}</p>
         <div class="flex flex-row gap-4 h-1/6 items-center">
             <img src="../static/info.png" alt="" class="max-h-7"/>

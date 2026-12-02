@@ -5,7 +5,7 @@
     <button class="lg:hidden self-end m-2 mb-2" @click.prevent="goUp">
         <img src="../static/uparrow.png" alt="" class="w-12 h-12">
     </button>
-        <div class="self-center text-[15px] text-[#D4AF37]">© 2023. Matej Visnjic</div>
+        <div class="self-center text-[15px] text-[#D4AF37]">© 2026. Matej Visnjic</div>
     </div>
 </template>
 
